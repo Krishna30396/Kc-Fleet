@@ -1,0 +1,23 @@
+# KC Fleet city
+
+A 3D city in white and blue that shows where the 350 KC Fleet devices belong, with moving traffic, trains, boats and people.
+
+**All readings and alerts are simulated.** Nothing comes from a real device. Device positions were chosen from each device's name and topic.
+
+## Run it
+
+```
+npx http-server . -p 8123 -c-1
+```
+
+Then open http://localhost:8123. It needs an internet connection, because three.js and the font load from the web.
+
+## Files
+
+- `index.html`: page and styles
+- `main.js`: camera, traffic, labels, panels
+- `city.js`, `hospital.js`: buildings and landmarks
+- `kit.js`: shared shapes and materials
+- `data.js`: the nine areas and their topics
+- `devices.js`: device details and positions
+- `readings.js`: simulated readings and alerts
