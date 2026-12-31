@@ -21,3 +21,8 @@ Then open http://localhost:8123. It needs an internet connection, because three.
 - `data.js`: the nine areas and their topics
 - `devices.js`: device details and positions
 - `readings.js`: simulated readings and alerts
+- `old/`: the older version, a dark touch map of the five walls
+
+## Old and new
+
+The round button in the top-right corner switches versions: the moon opens the old wall, the sun opens the 3D city. The old wall gets its readings from a server that is not in this repo, so without it the wall shows "reconnecting" and 0 online.

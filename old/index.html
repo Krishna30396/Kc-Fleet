@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#0b0c0e">
+<title>KC Fleet · Live wall</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top">
+  <button id="back" class="back" hidden aria-label="Back">‹ <span id="backLabel">Room</span></button>
+  <div class="brand"><b>KC</b><span>Smart city devices · live</span></div>
+  <div class="kpis">
+    <div class="kpi"><b id="kOnline">–</b><span>online now</span></div>
+    <div class="kpi"><b id="kTotal">350</b><span>devices on the walls</span></div>
+    <div class="kpi"><b id="kRate">–</b><span>readings / min</span></div>
+    <div class="kpi alarm"><b id="kAlarms">–</b><span>active alarms</span></div>
+  </div>
+  <div class="clock"><b id="clock">--:--</b><span id="conn" class="conn">connecting…</span></div>
+</header>
+<a id="swap" href="../index.html" title="New 3D version" aria-label="Open the new 3D version"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3 7 7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></svg></a>
+
+<main id="stage">
+  <section id="roomView" class="view"></section>
+  <section id="wallView" class="view" hidden></section>
+  <section id="deviceView" class="view" hidden></section>
+</main>
+
+<div id="hint" class="hint">Touch a wall to step closer · touch any device to look inside</div>
+<script src="parts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
