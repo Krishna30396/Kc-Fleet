@@ -48,5 +48,6 @@ dl{margin:0}dt{font-weight:600;padding-top:10px;border-top:1px solid var(--line)
 <div class="tools"><button id="home">Whole city</button><button id="inside" aria-pressed="false">See inside</button><button id="tour" aria-pressed="false">Tour</button><button id="play">Pause</button></div></div>
 <aside id="panel"></aside>
 <a id="swap" href="old/index.html" title="Older version" aria-label="Open the older version of KC Fleet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.2A8.3 8.3 0 0 1 9.8 4 8.3 8.3 0 1 0 20 14.2z"/></svg></a>
+<script>if(/\/city(\/|$)/.test(location.pathname))document.getElementById('swap').href='../index.html'</script>
 <script type="module">import('./main.js').catch(e=>{console.error(e);const w=document.getElementById('wait');if(w)w.textContent='The 3D view could not start in this browser. Try the latest Chrome or Edge with hardware acceleration on.'})</script>
 </body></html>
